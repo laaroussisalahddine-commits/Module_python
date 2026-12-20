@@ -1,5 +1,5 @@
 class Plant:
-    def __init__(self, name : str, height : float, age : int) -> None :
+    def __init__(self, name: str, height: float, age: int) -> None:
         self.name = name
         self._height = 0.0
         self._age = 0
@@ -7,35 +7,45 @@ class Plant:
         self.set_height(height, False)
         self.set_age(age, False)
 
-    def set_height(self, height : float, display: bool = True) -> None :
-        if height < 0 :
+    def set_height(self, height: float, display: bool = True) -> None:
+        if height < 0:
             print(f"{self.name}: Error, height can't be negative")
             print("Height update rejected")
-        else :
+        else:
             self._height = round(height, 1)
-            if display :
+            if display:
                 print(f"Height update: {self._height}cm")
 
-    def set_age(self, age : int, display : bool = True) -> None :
-        if age < 0 :
+    def set_age(self, age: int, display: bool = True) -> None:
+        if age < 0:
             print(f"{self.name}: Error, age can't be negative")
             print("Age update rejected\n")
-        else :
+        else:
             self._age = age
-            if display :
+            if display:
                 print(f"Age update: {self._age} days\n")
-    def show(self) -> None : 
-        print (f"Plant created: {self.name}: {self._height:.1f}cm, {self._age} days old\n")
-    
-    def after_update(self) -> None:
-        print (f"Current state: {self.name}: {self._height:.1f}cm, {self._age} days old")
 
-    def get_height(self) -> float :
+    def show(self) -> None:
+        print(
+            f"Plant created: {
+                self.name}: {
+                self._height:.1f}cm, {
+                self._age} days old\n")
+
+    def after_update(self) -> None:
+        print(
+            f"Current state: {
+                self.name}: {
+                self._height:.1f}cm, {
+                self._age} days old")
+
+    def get_height(self) -> float:
         return self._height
 
-    def get_age(self) -> int :
+    def get_age(self) -> int:
         return self._age
-    
+
+
 if __name__ == "__main__":
     print("=== Garden Security System ===")
 
