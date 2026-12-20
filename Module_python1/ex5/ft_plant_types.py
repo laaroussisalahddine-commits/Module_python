@@ -59,7 +59,6 @@ class Flower(Plant):
             print(f" {self.name} has not bloomed yet")
 
 
-
 class Tree(Plant):
     def __init__(
         self,
@@ -70,7 +69,6 @@ class Tree(Plant):
     ) -> None:
         super().__init__(name, height, age)
         self.trunk_diameter = round(trunk_diameter, 1)
-
 
     def produce_shade(self) -> None:
         print(
