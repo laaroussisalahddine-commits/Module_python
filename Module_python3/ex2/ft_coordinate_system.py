@@ -8,7 +8,7 @@ def get_player_pos() -> tuple:
         if len(formats) != 3:
             print("Invalid syntax")
             continue
-        position = ()
+        position: tuple[float, ...] = ()
         for arg in formats:
             try:
                 position += (float(arg),)

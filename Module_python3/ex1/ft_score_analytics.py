@@ -2,7 +2,6 @@ import sys
 
 
 def ft_score_analytics() -> None:
-    argc = len(sys.argv)
     print("=== Player Score Analytics ===")
     scores = []
     for arg in sys.argv[1:]:
